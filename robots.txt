@@ -4,4 +4,4 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
-Sitemap: https://baobab612.github.io/sunbaek-cleaning/sitemap.xml
+Sitemap: https://sunbaekclean.com/sitemap.xml
